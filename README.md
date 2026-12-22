@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7d2fd27b-c729-4de3-88b6-9d595292e2b5" alt="Swiggy SmartMatch logo" width="64" />
+  <img src="https://github.com/user-attachments/assets/7d2fd27b-c729-4de3-88b6-9d595292e2b5" alt="Swiggy SmartMatch logo" width="140" />
 </p>
 
 <h1 align="center">🍊 Swiggy SmartMatch</h1>
