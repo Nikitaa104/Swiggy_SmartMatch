@@ -1,0 +1,6 @@
+{
+  "name": "Swiggy SmartMatch",
+  "description": "Campus-focused group food ordering that helps college students find food squads, split delivery fees, unlock group discounts, and discover smart restaurant alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
