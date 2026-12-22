@@ -1,29 +1,38 @@
-# 🍊 Swiggy SmartMatch
+<p align="center">
+  <img src="public/images/smartmatch-logo.png" alt="Swiggy SmartMatch logo" width="70" />
+</p>
 
-**Less planning. More munching.**
+<h1 align="center">🍊 Swiggy SmartMatch</h1>
+
+<p align="center">
+  <strong>Less planning. More munching.</strong><br />
+  A campus-focused group food-ordering experience.<br />
+  Food for Thought Challenge 2.0 — Swiggy
+</p>
+
+<p align="center">
+  React · Vite · TypeScript · Tailwind CSS · Node.js · Express · PostgreSQL · Swiggy MCP
+</p>
+
+<p align="center">
+  <a href="https://swiggysmartmatch.vercel.app/"><strong>🚀 Explore SmartMatch Live</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nikitaa104/Swiggy_SmartMatch"><strong>View Source Code</strong></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/banner.png" alt="More than delivery. Smarter campus habits. Built for OIST Campus" width="100%" />
+</p>
+
+## Overview
 
 SmartMatch is a campus-focused group food-ordering experience designed to make ordering with friends easier, smarter and more convenient.
 
 Instead of spending 20 minutes in a group chat deciding what to eat, SmartMatch helps students discover compatible food groups based on restaurant preferences, budgets, delivery locations and ordering time.
 
-![Uploading image.png…]()
-
-
 When a group doesn't come together, SmartMatch doesn't leave users stranded. It helps them discover alternatives and find another way to complete their order.
 
-\<p align="center">
-&#x20; \<a href="[https://swiggysmartmatch.vercel.app/](https://swiggysmartmatch.vercel.app/)">
-&#x20;   \<strong>🚀 Explore SmartMatch Live\</strong>
-&#x20; \</a>
-&#x20; \&nbsp; · \&nbsp;
-&#x20; \<a href="[https://github.com/Nikitaa104/Swiggy_SmartMatch](https://github.com/Nikitaa104/Swiggy_SmartMatch)">
-&#x20;   \<strong>View Source Code\</strong>
-&#x20; \</a>
-\</p>
-
----
-
-## 💡 The Problem
+### The Problem
 
 College students frequently order food together, but coordinating a group order isn't always easy.
 
@@ -36,25 +45,38 @@ College students frequently order food together, but coordinating a group order 
 
 **The result?** Lost orders, frustrated students and missed opportunities for restaurants and food-delivery platforms.
 
-## ✨ Introducing SmartMatch
+### Introducing SmartMatch
 
 SmartMatch turns fragmented food-ordering decisions into a coordinated campus experience.
 
 Rather than simply creating another group-ordering interface, it focuses on **intelligent compatibility matching and recovering unsuccessful group-order attempts.**
 
-### 🔥 What makes SmartMatch different?
+## Screenshots
 
-| Feature                          | What it does                                                                                              |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| 🧠 Smart Compatibility Matching  | Matches students based on restaurant preferences, budget, location and ordering time.                     |
-| 👥 Campus Food Squads            | Helps students discover and join compatible group orders.                                                 |
-| ⏳ Smart Group Formation          | Uses a countdown and participant threshold to coordinate group formation.                                 |
-| 🛒 Individual Carts              | Every participant maintains control over their own food selections.                                       |
-| 🛟 Smart Group Rescue            | Helps users recover when their preferred group doesn't fill up.                                           |
+### Landing page
+![SmartMatch landing page](docs/screenshots/landing.png)
+
+### Group confirmation, individual cart and savings
+![Confirmed group with individual cart and group savings](docs/screenshots/group-confirmed.png)
+
+### Smart Group Rescue
+![Smart Group Rescue backup options](docs/screenshots/group-rescue.png)
+
+## Key Features
+
+### What makes SmartMatch different?
+
+| Feature | What it does |
+| --- | --- |
+| 🧠 Smart Compatibility Matching | Matches students based on restaurant preferences, budget, location and ordering time. |
+| 👥 Campus Food Squads | Helps students discover and join compatible group orders. |
+| ⏳ Smart Group Formation | Uses a countdown and participant threshold to coordinate group formation. |
+| 🛒 Individual Carts | Every participant maintains control over their own food selections. |
+| 🛟 Smart Group Rescue | Helps users recover when their preferred group doesn't fill up. |
 | 🍕 Smart Restaurant Alternatives | Suggests compatible restaurant alternatives when the original choice doesn't attract enough participants. |
-| 🔐 Individual Checkout           | Each participant reviews and confirms their own order.                                                    |
+| 🔐 Individual Checkout | Each participant reviews and confirms their own order. |
 
-## 🚀 How It Works
+### How It Works
 
 Four steps. Zero food drama.
 
@@ -74,7 +96,7 @@ Everyone gets their own individual cart. No mixing up orders or losing control o
 
 Review your order, confirm checkout and enjoy your food.
 
-### 🛟 What if your group doesn't form?
+### What if your group doesn't form?
 
 That's where Smart Group Rescue comes in.
 
@@ -82,9 +104,7 @@ Instead of ending the journey with a disappointing "No groups found" message, Sm
 
 **An unsuccessful match shouldn't mean a lost food order.**
 
----
-
-## 🧠 The SmartMatch Advantage
+### The SmartMatch Advantage
 
 Traditional group ordering focuses on collecting multiple orders.
 
@@ -92,34 +112,50 @@ SmartMatch focuses on finding the right people to order together.
 
 Our matching approach considers:
 
-- **Restaurant compatibility:** Are students interested in the same restaurant?
-- **Budget compatibility:** Are their spending preferences reasonably aligned?
-- **Location compatibility:** Can their delivery requirements be accommodated?
-- **Time compatibility:** Are they planning to order within a compatible time window?
-- **Group capacity:** Is there enough participation to make the group viable?
+| Factor | Question |
+| --- | --- |
+| **Restaurant compatibility** | Are students interested in the same restaurant? |
+| **Budget compatibility** | Are their spending preferences reasonably aligned? |
+| **Location compatibility** | Can their delivery requirements be accommodated? |
+| **Time compatibility** | Are they planning to order within a compatible time window? |
+| **Group capacity** | Is there enough participation to make the group viable? |
 
 The objective is to create meaningful matches rather than simply putting random students together.
 
----
+### Built Around User Control
 
-## 🏗️ Technology Stack
+Group ordering should never mean giving up control over your purchase.
+
+SmartMatch follows a few important principles:
+
+- Joining a group does not automatically place an order.
+- Every participant maintains an individual cart.
+- Every participant reviews their order before checkout.
+- Payment responsibility remains individual.
+- Users should have a clear fallback when matching fails.
+
+Convenience should never come at the cost of user control.
+
+## Tech Stack & Architecture
 
 SmartMatch is built around a full-stack architecture designed for real-time interactions, persistent data and intelligent matching.
 
-| Layer                     | Technologies                 |
-| ------------------------- | ---------------------------- |
-| Frontend                  | React, Vite, TypeScript      |
-| Styling                   | Tailwind CSS                 |
-| Backend                   | Node.js, Express, TypeScript |
-| Database                  | PostgreSQL, Prisma ORM       |
-| Geospatial capabilities   | PostGIS                      |
-| Real-time communication   | Socket.IO                    |
-| Background processing     | Redis, BullMQ                |
-| Authentication            | JWT-based authentication     |
-| Food platform integration | Swiggy MCP                   |
-| Deployment                | Vercel, Render               |
+### Stack
 
-### System Architecture
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React, Vite, TypeScript |
+| Styling | Tailwind CSS |
+| Backend | Node.js, Express, TypeScript |
+| Database | PostgreSQL, Prisma ORM |
+| Geospatial capabilities | PostGIS |
+| Real-time communication | Socket.IO |
+| Background processing | Redis, BullMQ |
+| Authentication | JWT-based authentication |
+| Food platform integration | Swiggy MCP |
+| Deployment | Vercel, Render |
+
+### Architecture
 
 ```text
                  STUDENT
@@ -155,25 +191,7 @@ SmartMatch is built around a full-stack architecture designed for real-time inte
                STUDENT UI
 ```
 
----
-
-## 🛡️ Built Around User Control
-
-Group ordering should never mean giving up control over your purchase.
-
-SmartMatch follows a few important principles:
-
-- Joining a group does not automatically place an order.
-- Every participant maintains an individual cart.
-- Every participant reviews their order before checkout.
-- Payment responsibility remains individual.
-- Users should have a clear fallback when matching fails.
-
-Convenience should never come at the cost of user control.
-
----
-
-## 📈 Business Opportunity
+## Business Opportunity
 
 SmartMatch is designed to explore how campus communities can create additional value across the food-delivery ecosystem.
 
@@ -187,9 +205,7 @@ Potential business outcomes include:
 
 These are business hypotheses to validate through campus research and pilot experiments.
 
----
-
-## 🧰 Getting Started
+## Local Setup & Running Instructions
 
 Want to explore the project locally?
 
@@ -265,9 +281,7 @@ npm run dev
 
 The development setup runs the frontend, backend and background worker.
 
----
-
-## 🗺️ What's Next?
+## What's Next?
 
 SmartMatch is an evolving product prototype. The next milestones focus on:
 
@@ -278,9 +292,7 @@ SmartMatch is an evolving product prototype. The next milestones focus on:
 - Measuring group completion and order recovery.
 - Preparing for a controlled campus pilot.
 
----
-
-## 🎯 Built For
+## Built For
 
 **Food for Thought Challenge 2.0 — Swiggy**
 
@@ -290,4 +302,10 @@ A product idea built around a simple question:
 
 ---
 
-\<p align="center">   \<strong>🍊 Swiggy SmartMatch\</strong>   \<br/>   Your cravings called. They want a squad.   \<br/>\<br/>   \<a href="[https://swiggysmartmatch.vercel.app/](https://swiggysmartmatch.vercel.app/)">Live Prototype\</a>   \&nbsp; · \&nbsp;   \<a href="[https://github.com/Nikitaa104/Swiggy_SmartMatch](https://github.com/Nikitaa104/Swiggy_SmartMatch)">GitHub Repository\</a> \</p>
+<p align="center">
+  <strong>🍊 Swiggy SmartMatch</strong><br />
+  Your cravings called. They want a squad.<br /><br />
+  <a href="https://swiggysmartmatch.vercel.app/">Live Prototype</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nikitaa104/Swiggy_SmartMatch">GitHub Repository</a>
+</p>
