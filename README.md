@@ -21,10 +21,6 @@
   <a href="https://github.com/Nikitaa104/Swiggy_SmartMatch"><strong>View Source Code</strong></a>
 </p>
 
-<p align="center">
-  <img src="<img width="1426" height="731" alt="Screenshot 2026-12-22 124652" src="https://github.com/user-attachments/assets/13364470-48ce-49af-8ba7-6d8e6d5d5fe3" /> 
-  alt="More than delivery. Smarter campus habits. Built for OIST Campus" width="100%" />
-</p>
 
 ## Overview
 
@@ -56,13 +52,16 @@ Rather than simply creating another group-ordering interface, it focuses on **in
 ## Screenshots
 
 ### Landing page
-![SmartMatch landing page](docs/screenshots/landing.png)
+<img width="1426" height="731" alt="Screenshot 2026-12-22 124652" src="https://github.com/user-attachments/assets/eb1ca9b1-3371-40db-a3fa-197bd4dcf628" />
+
 
 ### Group confirmation, individual cart and savings
-![Confirmed group with individual cart and group savings](docs/screenshots/group-confirmed.png)
+<img width="1176" height="682" alt="Screenshot 2026-12-22 124918" src="https://github.com/user-attachments/assets/f76a6f16-0e1f-4f56-889e-09171fdf775a" />
+
 
 ### Smart Group Rescue
-![Smart Group Rescue backup options](docs/screenshots/group-rescue.png)
+<img width="1185" height="757" alt="Screenshot 2026-12-22 124856" src="https://github.com/user-attachments/assets/e26eaafb-8fa1-4c4b-b727-1f346e3138d6" />
+
 
 ## Key Features
 
