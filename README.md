@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="public/images/smartmatch-logo.png" alt="Swiggy SmartMatch logo" width="70" />
+  <img width="1024" height="1024" alt="39552a73-a182-4ea7-8468-10f2c1333989" src="https://github.com/user-attachments/assets/7d2fd27b-c729-4de3-88b6-9d595292e2b5" />
 </p>
 
 <h1 align="center">🍊 Swiggy SmartMatch</h1>
@@ -21,7 +22,8 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/banner.png" alt="More than delivery. Smarter campus habits. Built for OIST Campus" width="100%" />
+  <img src="<img width="1426" height="731" alt="Screenshot 2026-12-22 124652" src="https://github.com/user-attachments/assets/13364470-48ce-49af-8ba7-6d8e6d5d5fe3" /> 
+  alt="More than delivery. Smarter campus habits. Built for OIST Campus" width="100%" />
 </p>
 
 ## Overview
