@@ -244,8 +244,22 @@ export const LandingPage: React.FC = () => {
 
       <main>
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-white">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
+        <section
+          className="relative overflow-hidden bg-white"
+          style={{
+            backgroundColor: '#FFFFFF',
+            backgroundImage:
+              'url("https://media.dealstreetasia.com/uploads/2023/05/swiggy.jpg?fit=985%2C544")',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center right',
+            backgroundRepeat: 'no-repeat',
+          }}
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/50"
+          />
+          <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
             {/* Left Column */}
             <div className="lg:col-span-6">
               <span className="inline-flex items-center gap-2 rounded-full bg-[#FC8019]/10 px-3.5 py-1.5 text-xs font-bold tracking-wide text-[#FC8019]">
@@ -404,8 +418,23 @@ export const LandingPage: React.FC = () => {
         </section>
 
         {/* How It Works */}
-        <section id="how-it-works" className="bg-white py-16 lg:py-20">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <section
+          id="how-it-works"
+          className="relative overflow-hidden bg-white py-16 lg:py-20"
+          style={{
+            backgroundColor: '#FFFFFF',
+            backgroundImage:
+              'url("https://media.assettype.com/freepressjournal/2025-05-09/izlm4dmm/EDB41968-99C0-4BAB-880D-35E63081D732.jpeg?auto=format%2Ccompress&ogImage=true&rect=0%2C0%2C3900%2C2194&w=1200")',
+            backgroundSize: 'contain',
+            backgroundPosition: 'right center',
+            backgroundRepeat: 'no-repeat',
+          }}
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/95 via-white/88 to-white/65"
+          />
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <span className="text-xs font-bold uppercase tracking-wider text-[#FC8019]">
                 How It Works
@@ -449,8 +478,23 @@ export const LandingPage: React.FC = () => {
         </section>
 
         {/* SmartMatch Features */}
-        <section id="about" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-          <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+        <section
+          id="about"
+          className="relative overflow-hidden bg-[#F7F8FA] py-16 lg:py-20"
+          style={{
+            backgroundColor: '#F7F8FA',
+            backgroundImage: 'url("https://i.cdn.newsbytesapp.com/images/l62520260105164122.jpeg")',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+          }}
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[#F7F8FA]/82"
+          />
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-[#FC8019]">
                 About SmartMatch
@@ -483,6 +527,7 @@ export const LandingPage: React.FC = () => {
                 </div>
               );
             })}
+            </div>
           </div>
         </section>
 
